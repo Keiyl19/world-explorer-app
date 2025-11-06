@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+    <title>World Exploerer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="nav" id="nav">
+      <button class="readBtn" id="readBtn">View Saved Initeraries</button>
+      <button class="homeBtn" id="homeBtn">Home</button>
+    </div>
+    <h1 class="title">World Explorer</h1>
+    
+    <div class="search-area">
+      <input type="text" class="search_input" id="country" placeholder="Enter country">
+      <button class="searchBtn" id="searchBtn">Search</button>
+    </div>
+    <!-- box for create button....for easier styling(i prefer to style div)-->
+    <div class="nav-create" id="nav-create">
+      <button class="itineraryBtn" id="itineraryBtn">Create initerary</button>
+    </div>
+    
+    <div class="img-container" id="img-container"><!--random cool image-->
+      <img src="https://th.bing.com/th/id/OIP.g_XRfG5Pwviqyc7jkPiS2wHaDt?w=317&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="img">
+      <img src="https://th.bing.com/th/id/OIP.M3Ye1jcNRWHwBimTEwCJIgHaE0?w=329&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="img">
+      <img src="https://th.bing.com/th/id/OIP.km8r_RuRx3Y_Z4S3HT_KogHaEK?w=313&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="img">
+    </div>
+
+    <!--only appear when changing the display style-->
+    <!-----------popup for select month------------>
+    <div id="popup">
+      <div class="content">
+        <h3>Select Month</h3>
+        <select id="monthSelect">
+          <option value="">-- Choose a month --</option>
+          <option>January</option>
+          <option>February</option>
+          <option>March</option>
+          <option>April</option>
+          <option>May</option>
+          <option>June</option>
+          <option>July</option>
+          <option>August</option>
+          <option>September</option>
+          <option>October</option>
+          <option>November</option>
+          <option>December</option>
+        </select>
+
+        <div class="modal-buttons">
+          <button id="confirmMonth">Confirm</button>
+          <button id="cancelMonth" class="cancel-btn">Back</button>
+        </div>
+      </div>
+    </div>
+
+
+    <script src="index.js"></script>
+  </body>
+</html>

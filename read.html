@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Saved Itineraries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav" id="nav">
+    <button class="backBtn" id="backBtn">Home</button>
+    </div>
+  <div class="container">
+    <h1 class="title">Saved Itineraries</h1>
+  </div>
+
+  <!--only appear when changing the display style-->
+  <!-----------popup for select month------------>
+
+  <div id="popup">
+      <div class="content">
+        <h3>Select Month</h3>
+        <select id="monthSelect">
+          <option value="">-- Choose a month --</option>
+          <option>January</option>
+          <option>February</option>
+          <option>March</option>
+          <option>April</option>
+          <option>May</option>
+          <option>June</option>
+          <option>July</option>
+          <option>August</option>
+          <option>September</option>
+          <option>October</option>
+          <option>November</option>
+          <option>December</option>
+        </select>
+
+        <div class="modal-buttons">
+          <button id="confirmMonth">Confirm</button>
+          <button id="cancelMonth" class="cancel-btn">Back</button>
+        </div>
+      </div>
+    </div>
+
+  <div class="readDiv" id="readDiv"></div><!--result appear here-->
+
+  <script src="read.js"></script>
+</body>
+</html>

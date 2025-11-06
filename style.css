@@ -1,0 +1,350 @@
+* { /**Universal styling**/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{/* to prevent bacground image from displayed not enough (broken english ;( )*/
+  height: 100%;          
+  margin: 0;             
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  margin: auto;
+  max-width: 100%;
+  min-height: 100%;
+  padding: 2rem;
+  background-image: url('https://res.cloudinary.com/enchanting/q_90,f_auto,c_lfill,w_1400,h_800,x_w_mul_0.51,y_h_mul_0.67,g_xy_center/quark-web/2024/09/world_explorer_exterior_antarctica_drone_credit_drone_pilot_-_guillaume_marion_-_hq_pilots_6.jpg');/*shippppp*/
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  backdrop-filter: blur(5px); /*aesthetic*/
+
+}
+
+/*navigation bar gor redirect page button*/
+.nav{
+  background-color: rgba(255, 255, 255, 0.4);; 
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px); /*blur effect*/
+  
+  border: 1px solid rgba(255, 255, 255, 0.7);; 
+  border-radius: 20px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 1rem;
+  width: 100%;
+}
+/*hide create button*/
+.nav-create{
+  display: none;
+}
+
+/*hide home button when at homepage or index.html before resultDiv appear*/
+.homeBtn{
+  display: none;
+}
+button {/*----------------------Universal style of button-------------------*/
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 10px rgba(160, 220, 255, 0.3),
+              inset 0 0 15px rgba(180, 240, 255, 0.2);
+  cursor: pointer;
+  font-size: 18px;
+  padding: 15px 30px;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 15px #B9E6FF, inset 0 0 10px rgba(255,255,255,0.3);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 0 15px rgba(255,255,255,0.5);
+}
+
+.text {
+  color: #d0a756;
+  font-weight: 700;
+  margin: auto;
+  transition: all 0.3s;
+  width: fit-content;
+}
+
+.title {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 70px; 
+    font-weight: 800; 
+    color: #c5e1ff; 
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+    letter-spacing: 1px;
+}
+
+
+.resultDiv ,.img-container{
+    background-color: rgba(255, 255, 255, 0.4);; 
+    backdrop-filter: blur(10px); 
+    
+    border: 1px solid rgba(255, 255, 255, 0.7);; 
+    border-radius: 20px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+    
+    padding: 30px;
+    width: auto;
+    margin: 40px auto;
+    max-width: 100%;
+    word-wrap: break-word;/*prevent word from wrapping with the resultdiv*/
+    white-space: normal;
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.7; 
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.resultDiv p {
+    font-size: 1.05em; 
+    margin-bottom: 12px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: baseline; 
+    padding-bottom: 5px; 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+/*Input template 'https://uiverse.io/alexruix/evil-parrot-59' and 'https://uiverse.io/adamgiebl/rude-bear-14'*/
+.search-area {
+  display: flex;
+  align-items: center;
+}
+
+input {
+  min-height: 50px;
+  max-width: 250px;
+  padding: 0 1rem;
+  color: #080808;
+  font-size: 15px;
+  border: 1px solid #5e4dcd;
+  border-radius: 10px ;
+  background-color: transparent;
+}
+
+.searchBtn {
+  position: relative;
+  display: inline-block;
+  margin: 15px;
+  padding: 15px 30px;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #725AC1;
+  background: transparent;
+  cursor: pointer;
+  transition: ease-out 0.5s;
+  border: 2px solid #725AC1;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 0 #725AC1;
+}
+
+.searchBtn:hover {
+  color: white;
+  box-shadow: inset 0 -100px 0 0 #725AC1;
+}
+
+.searchBtn:active {
+  transform: scale(0.9);
+}
+/*-----------------------------------------popular styling-----------------------------------*/
+.popular{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.popular-countaries {/*sorry for mispelled*/
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 2px solid #0077cc;
+    border-radius: 50px;
+    padding: 30px;
+    margin: 20px auto;
+    width: 90%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.country-item {/*------------------------------------country box-----------------------------*/
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    padding: 20px;
+    transition: 0.2s ease;
+}
+
+.country-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.country-name{
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 40px; 
+  font-weight: 800; 
+  color: #c5e1ff; 
+  margin-bottom: 5px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+  letter-spacing: 1px;
+}
+/*---------------------------------flag and arm size adjustment------------------------*/
+.flag,.arm{
+  width: 180px;
+  height: 150px;
+  border-radius: 25px;
+}
+
+.img{
+  margin-left: 10px;
+  border-radius: 25px;
+  transition: 0.2s ease;
+}
+
+.img:hover{
+  transform: scale(1.04);
+}
+
+.imgCountry{
+  width: 180px;
+  height: 150px;
+  border-radius: 25px;
+}
+/*-------------------------------------------for border list styling-----------------------------*/
+.border-list {
+  text-align: center;
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.2);
+}
+
+.border-list p{/*to center the p*/
+  display: inline-block;
+}
+
+.border-list ul {
+  list-style-type: none;
+}
+
+.border-list li {
+  font-size: 16px;
+}
+
+/*----------------------------------------------popup styling--------------------------*/
+#popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.content {/*inside popup div*/
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 20px 30px;
+  color: white;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.content select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.8);
+  color: black;
+}
+
+.modal-buttons {/*inside div for cancel and confirm button*/
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+/*overwrite universal button styling*/
+.content button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #0078ff;
+  color: white;
+  font-weight: 600;
+  flex: 1;
+  margin: 0 4px;
+}
+
+.cancel-btn {
+  background-color: #888;
+}
+
+/*-----------------------------read.html--------------------------*/
+.readDiv{
+  margin-bottom: 20px; 
+  padding: 15px; 
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+  gap: 20px; 
+  justify-items: center;
+
+}
+
+.data {/*inside readDiv for display data*/
+  background: rgba(255,255,255,0.2);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: 250px; /* fixed card width */
+  text-align: center;
+
+  margin-bottom: 20px; 
+  padding: 15px; 
+  border: 2px solid #ddd; 
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.readDiv p{
+  font-size: 20px;
+}
+
